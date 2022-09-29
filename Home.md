@@ -2,5 +2,6 @@ Welcome to the weview wiki!
 
 # Project Design Documents
 
-- [MVP list](mvp-list)
+- [MVP List](mvp-list)
 - [Schema](schema)
+- [Sample State](sample-state)
