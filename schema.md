@@ -18,22 +18,46 @@ add this where you need to (remove this comment later -- give this person a stri
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `has_many $`
+- `has_many videos`
+- `has_many comments`
+- `has_many replies`
+- `has_many hands`
 
-## `$`
+## `videos`
 
-| column name  | data type | details                        |
-| :----------- | :-------: | :----------------------------- |
-| `id`         |  integer  | not null, primary key          |
-| `author_id`  |  integer  | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name    | data type | details                        |
+| :------------- | :-------: | :----------------------------- |
+| `id`           |  integer  | not null, primary key          |
+| `uploader_id`  |  integer  | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
-- `author_id` references `users`
+- `uploader_id` references `users`
 - index on `author_id`
 - `belongs_to author`
 
-## `$`
+## `comments`
+
+| column name   | data type | details               |
+| :------------ | :-------: | :-------------------- |
+| `id`          |  integer  | not null, primary key |
+| `commenter_id`|  integer  | not null, foreign key |
+| `video_id`    |  integer  | not null, foreign key |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+## `replies`
+
+| column name   | data type | details               |
+| :------------ | :-------: | :-------------------- |
+| `id`          |  integer  | not null, primary key |
+| `commenter_id`|  integer  | not null, foreign key |
+| `video_id`    |  integer  | not null, foreign key |
+| `parent_id`   |  integer  | not null, foreign key |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+## `hands`
 
 | column name  | data type | details               |
 | :----------- | :-------: | :-------------------- |
