@@ -1,4 +1,4 @@
-Welcome to the weview wiki!
+Welcome to the WeView wiki!
 
 # Project Design Documents
 
