@@ -5,3 +5,5 @@ Welcome to the WeView wiki!
 - [MVP List](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
+- [Frontend Routes and Components](frontend)
+- [Backend Routes](backend)
