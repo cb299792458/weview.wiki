@@ -1,8 +1,5 @@
 # Postgres Database Schema
 
-add this where you need to (remove this comment later -- give this person a strike if this is still here)
-| `$` | string/integer/float/boolean | not null, indexed, foreign key, unique |
-
 ## `users`
 
 | column name       | data type | details                   |
