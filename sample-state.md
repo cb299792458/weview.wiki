@@ -36,11 +36,34 @@
         email: "huiwen.v.yang@gmail.com"
       }
     },
+    comments: {
+        1: {
+          id: 1,
+          commenter_id: 2,
+          video_id: 1,
+          timestamp: 123,
+          parent_id: null,
+          body: "What about a ball? After I throw it, it stops."
+        }
+        2: {
+          id: 2,
+          commenter_id: 1,
+          video_id: 1,
+          timestamp: 123,
+          parent_id: 1,
+          body: "There are external forces, gravity and friction. In space, it would keep going."
+        }
+    }
     likes: {
         1: {
            id: 1, 
            user_id: 2,
            video_id: 1
+        }
+        2: {
+           id: 2, 
+           user_id: 2,
+           video_id: 2
         }
     }
   },
