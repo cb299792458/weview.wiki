@@ -48,17 +48,6 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-## `replies`
-
-| column name   | data type | details               |
-| :------------ | :-------: | :-------------------- |
-| `id`          |  integer  | not null, primary key |
-| `commenter_id`|  integer  | not null, foreign key |
-| `video_id`    |  integer  | not null, foreign key |
-| `parent_id`   |  integer  | not null, foreign key |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
-
 ## `likes`
 
 | column name | data type | details                        |
