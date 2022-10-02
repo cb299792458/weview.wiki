@@ -35,6 +35,11 @@
         username: "bunny",
         email: "huiwen.v.yang@gmail.com"
       }
+      3: {
+        id: 3,
+        username: "rando",
+        email: "randy.rando@gmail.com"
+      }
     },
     comments: {
         1: {
@@ -66,14 +71,41 @@
            video_id: 2
         }
     }
+    raises: {
+        1: {
+           id: 1, 
+           user_id: 2,
+           comment_id: 1
+        }
+    }
+    thumbs: {
+        1: {
+           id: 1, 
+           user_id: 3,
+           comment_id: 1
+        }
+    }
+    wais: {
+        1: {
+           id: 1, 
+           user_id: 2,
+           comment_id: 2
+        }
+    }
+    boos: {
+        1: {
+           id: 1, 
+           user_id: 3,
+           comment_id: 2
+        }
+    }
   },
   ui: {
     loading: true/false,
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 1 }
 }
