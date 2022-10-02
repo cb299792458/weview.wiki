@@ -1,39 +1,46 @@
 ```js
 {
   entities: {
-    chirps: {
+    videos: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        uploader_id: 1,
+        title: "Unit 3 Lesson 1: Newton's First Law",
+        video_url: "./ayce/plz/help",
+        description: "Explaining Newton's First Law"
+      },
+      1: {
+        id: 1,
+        uploader_id: 1,
+        title: "Unit 3 Lesson 2: Newton's Second Law",
+        video_url: "./ayce/plz/help",
+        description: "Explaining Newton's Second Law"
+      },
+      1: {
+        id: 1,
+        uploader_id: 1,
+        title: "Unit 3 Lesson 3: Newton's Third Law",
+        video_url: "./ayce/plz/help",
+        description: "Explaining Newton's Third Law"
+      },
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "lamby",    
+        email: "brianrlam@gmail.com"   
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
-    },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "bunny",
+        email: "huiwen.v.yang@gmail.com"
       }
     },
     likes: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           user_id: 2,
+           video_id: 1
         }
     }
   },
@@ -45,5 +52,5 @@
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
