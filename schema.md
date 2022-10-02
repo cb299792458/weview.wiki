@@ -17,8 +17,10 @@
 - index on `session_token, unique: true`
 - `has_many videos`
 - `has_many comments`
-- `has_many replies`
-- `has_many hands`
+- `has_many raises`
+- `has_many thumbs`
+- `has_many wais`
+- `has_many boos`
 
 ## `videos`
 
@@ -42,6 +44,7 @@
 | `id`          |  integer  | not null, primary key |
 | `commenter_id`|  integer  | not null, foreign key |
 | `video_id`    |  integer  | not null, foreign key |
+| `parent_id`   |  integer  | not null, foreign key |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
