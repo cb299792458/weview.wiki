@@ -49,7 +49,8 @@
 | `commenter_id` | integer   | not null, foreign key |
 | `video_id`     | integer   | not null, foreign key |
 | `timestamp`    | integer   | not null              |
-| `parent_id`    | integer   | not null, foreign key |
+| `parent_id`    | integer   | foreign key           |
+| `body`         | text      | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
