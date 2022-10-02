@@ -17,6 +17,7 @@
 - index on `session_token, unique: true`
 - `has_many videos`
 - `has_many comments`
+- `has_many likes`
 - `has_many raises`
 - `has_many thumbs`
 - `has_many wais`
@@ -24,29 +25,38 @@
 
 ## `videos`
 
-| column name    | data type | details                        |
-| :------------- | :-------: | :----------------------------- |
-| `id`           | integer   | not null, primary key          |
-| `uploader_id`  | integer   | not null, indexed, foreign key |
-| `title`        | string    | not null                       |
-| `description`  | text      | not null                       |
-| `created_at`   | datetime  | not null                       |
-| `updated_at`   | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `uploader_id` | integer   | not null, indexed, foreign key |
+| `title`       | string    | not null                       |
+| `video_url`   | string    | not null                       |
+| `description` | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
-- `uploader_id` references `users`
 - index on `uploader_id`
+- `uploader_id` references `users`
 - `belongs_to uploader`
+- `has_many comments`
+- `has_many children`
 
 ## `comments`
 
-| column name   | data type | details               |
-| :------------ | :-------: | :-------------------- |
-| `id`          |  integer  | not null, primary key |
-| `commenter_id`|  integer  | not null, foreign key |
-| `video_id`    |  integer  | not null, foreign key |
-| `parent_id`   |  integer  | not null, foreign key |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `commenter_id` | integer   | not null, foreign key |
+| `video_id`     | integer   | not null, foreign key |
+| `timestamp`    | integer   | not null              |
+| `parent_id`    | integer   | not null, foreign key |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
+
+- index on `video_id`
+- `belongs_to commenter`
+- `belongs_to video`
+- `belongs_to parent` (optional parent comment)
 
 ## `likes`
 
@@ -58,6 +68,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+- index on `video_id`
+- `belongs_to user`
+- `belongs_to video`
+
 ## `raises`
 
 | column name | data type | details                        |
@@ -67,6 +81,10 @@
 | comment_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+- index on `comment_id`, uniqueness: { scope: :user_id }
+- `belongs_to comment`
+- `belongs_to user`
 
 ## `thumbs`
 
@@ -78,6 +96,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+- index on `comment_id`, uniqueness: { scope: :user_id }
+- `belongs_to comment`
+- `belongs_to user`
+
 ## `wais`
 
 | column name | data type | details                        |
@@ -88,6 +110,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+- index on `comment_id`, uniqueness: { scope: :user_id }
+- `belongs_to comment`
+- `belongs_to user`
+
 ## `boos`
 
 | column name | data type | details                        |
@@ -97,3 +123,7 @@
 | comment_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+- index on `comment_id`, uniqueness: { scope: :user_id }
+- `belongs_to comment`
+- `belongs_to user`
