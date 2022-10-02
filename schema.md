@@ -24,14 +24,16 @@
 
 | column name    | data type | details                        |
 | :------------- | :-------: | :----------------------------- |
-| `id`           |  integer  | not null, primary key          |
-| `uploader_id`  |  integer  | not null, indexed, foreign key |
+| `id`           | integer   | not null, primary key          |
+| `uploader_id`  | integer   | not null, indexed, foreign key |
+| `title`        | string    | not null                       |
+| `description`  | text      | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
 - `uploader_id` references `users`
-- index on `author_id`
-- `belongs_to author`
+- index on `uploader_id`
+- `belongs_to uploader`
 
 ## `comments`
 
@@ -54,10 +56,52 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-## `hands`
+## `likes`
 
-| column name  | data type | details               |
-| :----------- | :-------: | :-------------------- |
-| `id`         |  integer  | not null, primary key |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| video_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## `raises`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## `thumbs`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## `wais`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## `boos`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
