@@ -71,32 +71,12 @@
            video_id: 2
         }
     }
-    raises: {
+    doots: {
         1: {
            id: 1, 
            user_id: 2,
-           comment_id: 1
-        }
-    }
-    thumbs: {
-        1: {
-           id: 1, 
-           user_id: 3,
-           comment_id: 1
-        }
-    }
-    wais: {
-        1: {
-           id: 1, 
-           user_id: 2,
-           comment_id: 2
-        }
-    }
-    boos: {
-        1: {
-           id: 1, 
-           user_id: 3,
-           comment_id: 2
+           comment_id: 1,
+           type: "W"
         }
     }
   },
