@@ -73,7 +73,7 @@
 - `belongs_to user`
 - `belongs_to video`
 
-## `votes`
+## `doots`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -85,19 +85,6 @@
 | updated_at  | datetime  | not null                       |
 
 - index on `comment_id`, uniqueness: { scope: :user_id }
-- `belongs_to comment`
-- `belongs_to user`
-
-## `downvote`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| comment_id  | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-- index on `comment_id`, uniqueness: { scope: :user_id }
+- type validates inclusion: { in: ["Q","W","E","X"] }
 - `belongs_to comment`
 - `belongs_to user`
