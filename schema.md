@@ -73,13 +73,14 @@
 - `belongs_to user`
 - `belongs_to video`
 
-## `raises`
+## `votes`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | comment_id  | integer   | not null, indexed, foreign key |
+| type        | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -87,35 +88,7 @@
 - `belongs_to comment`
 - `belongs_to user`
 
-## `thumbs`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| comment_id  | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-- index on `comment_id`, uniqueness: { scope: :user_id }
-- `belongs_to comment`
-- `belongs_to user`
-
-## `wais`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| comment_id  | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-- index on `comment_id`, uniqueness: { scope: :user_id }
-- `belongs_to comment`
-- `belongs_to user`
-
-## `boos`
+## `downvote`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
