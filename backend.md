@@ -9,6 +9,12 @@
 - `POST /api/videos/` - upload video
 - `PATCH /api/videos/:videoId` - edit video
 - `DELETE /api/videos/:videoId` - remove video
+
+## `comments`
 - `` - 
+
+## `votes`
 - `` - 
+
+## `users`
 - `` - 
