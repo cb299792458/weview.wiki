@@ -18,10 +18,7 @@
 - `has_many videos`
 - `has_many comments`
 - `has_many likes`
-- `has_many raises`
-- `has_many thumbs`
-- `has_many wais`
-- `has_many boos`
+- `has_many votes`
 
 ## `videos`
 
