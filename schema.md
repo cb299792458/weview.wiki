@@ -73,7 +73,7 @@
 - `belongs_to user`
 - `belongs_to video`
 
-## `doots`
+## `votes`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
