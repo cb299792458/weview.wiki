@@ -17,3 +17,4 @@
     - `VideoForm`
 - `/videos/:videoId`
     - `VideoShow`
+    - `CommentShow`
