@@ -21,5 +21,5 @@
 - `DELETE /api/votes/:voteId` - remove vote
 
 ## `users`
-- `GET`/api/users/:userId - user video index
-- `POST` /api/users - sign up
+- `GET /api/users/:userId` - user video index
+- `POST /api/users` - sign up
