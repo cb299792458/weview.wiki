@@ -1,6 +1,7 @@
 # MVP List
 
 WeView, a YouTube clone, is a video platform.
+[Placeholder Link](https://youtube.com)
 
 ### 1. Hosting on Heroku (10/10/2022)
 
