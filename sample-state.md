@@ -37,11 +37,6 @@
         username: "bunny",
         email: "huiwen.v.yang@gmail.com"
       }
-      3: {
-        id: 3,
-        username: "random",
-        email: "randy.rando@gmail.com"
-      }
     },
     comments: {
         1: {
