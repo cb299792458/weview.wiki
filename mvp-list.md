@@ -2,8 +2,6 @@
 
 WeView, a YouTube clone, is a video platform.
 
-[Placeholder Link](https://youtube.com)
-
 ### 1. Hosting on Heroku (10/10/2022)
 
 ### 2. New account creation, login, and guest/demo login (10/08/2022, 2 days)
