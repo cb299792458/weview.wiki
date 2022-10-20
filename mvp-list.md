@@ -8,7 +8,7 @@ WeView, a YouTube clone, is a video platform.
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in, namely making comments/replies and voting. 
+- Users can't use certain features without logging in, namely making comments/replies and uploading videos. 
 
 ### 3. Videos (10/10/2022, 2 days)
 
@@ -26,10 +26,10 @@ WeView, a YouTube clone, is a video platform.
 - Logged in users can reply to comments on videos.
 - Users will see replies to comments as they watch videos.
 
-### 6. Votes (10/15/2022, 1 day)
+### 6. Search (10/15/2022, 1 day)
 
-- Logged in users can vote on comments
-- There will be four "flavors" of votes
-- Votes will determine how comments appear
+- Search will be used filter videos by title.
+- Search will be able to parse multiple words at once.
+- Search will additionally be used to filter videos by uploader.
 
 ### 7. Production README (10/16/2022, 0.5 days)
